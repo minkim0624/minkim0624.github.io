@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soriya - Registrations</title>
+<meta name="description" content="Soriya is a student-led initiative providing free academic support to elementary school students.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="join">
+<nav id="nav"><a class="brand" href="index.html">Soriya</a><div><a href="index.html">Home</a><a href="our-team.html">Our Team</a><a href="registrations.html" aria-current="page">Registrations</a></div></nav>
+<header class="hero"><h1><img src="images/header-join.png" width="1568" height="363" alt="join now!"></h1></header>
+<main>
+<section class="wrap info">
+<img src="images/cap-blue.png" alt=""><div><h3>Grade Levels</h3><p>We provide services to all students from grades 1-5</p></div>
+<img src="images/book-blue.png" alt=""><div><h3>Subjects Offered</h3><p>We offer math and english tutoring</p></div>
+</section>
+<section class="band register"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeBtF7u-gAuw9dgS_5FgXji6Jft7Jrih7D_Ib0i9WIun4ZQag/viewform" target="_blank" rel="noopener">Register for Soriya</a></section>
+</main>
+<footer>Contact us: <a href="mailto:learnwithsoriya@gmail.com">learnwithsoriya@gmail.com</a></footer>
+<script>
+const nav=document.getElementById("nav");
+const update=()=>nav.classList.toggle("scrolled",scrollY>10);
+addEventListener("scroll",update,{passive:true});update();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soriya - Our Team</title>
+<meta name="description" content="Soriya is a student-led initiative providing free academic support to elementary school students.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="team">
+<nav id="nav"><a class="brand" href="index.html">Soriya</a><div><a href="index.html">Home</a><a href="our-team.html" aria-current="page">Our Team</a><a href="registrations.html">Registrations</a></div></nav>
+<header class="hero"><h1><img src="images/header-team.png" width="1568" height="363" alt="meet our team"></h1></header>
+<main>
+<section class="wrap story">
+<h3>Our Story:</h3>
+<p>As students ourselves, we know how frustrating it can be to struggle with a concept and how rewarding it feels when something finally clicks. We've been fortunate to have people who encouraged us and gave us an extra nudge when we needed it, and we wanted to be that person for younger students.</p>
+<p>That's why we founded Soriya. Our goal is to provide free, accessible tutoring that helps children feel supported, build confidence, and enjoy learning. Through Soriya, we hope to give back to our community and make a meaningful difference in the lives of young learners, one student at a time.</p>
+</section>
+<section class="band tutors center"><h2>Meet Our Tutors</h2></section>
+<section class="wrap people">
+<div><div class="frame"><img src="images/min-kim.jpg" alt="Min (Mia) Kim"></div><h3>Min (Mia) Kim</h3><p class="role">Co-Founder &amp; Tutor</p><p class="school">School: Branham High School</p><p>Mia has experience volunteering in coding classes, K-school and other youth programs. She enjoys helping younger students explore new concepts and develop confidence in their abilities. Outside of academics, she enjoys archery and playing the cello.</p></div>
+<div><div class="frame"><img src="images/sneha-nair.jpg" alt="Sneha Nair"></div><h3>Sneha Nair</h3><p class="role">Co-Founder &amp; Tutor</p><p class="school">School: Branham High School</p><p>Sneha has experience teaching dance to younger students and participating in community programs. She is passionate about helping children learn in an encouraging and supportive environment. Her interests include dance, violin and basketball.</p></div>
+</section>
+</main>
+<footer>Contact us: <a href="mailto:learnwithsoriya@gmail.com">learnwithsoriya@gmail.com</a></footer>
+<script>
+const nav=document.getElementById("nav");
+const update=()=>nav.classList.toggle("scrolled",scrollY>10);
+addEventListener("scroll",update,{passive:true});update();
+</script>
+</body>
+</html>

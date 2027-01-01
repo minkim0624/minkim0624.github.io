@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soriya</title>
+<meta name="description" content="Soriya is a student-led initiative providing free academic support to elementary school students.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<nav id="nav"><a class="brand" href="index.html">Soriya</a><div><a href="index.html" aria-current="page">Home</a><a href="our-team.html">Our Team</a><a href="registrations.html">Registrations</a></div></nav>
+<header class="hero"><h1><img src="images/header-home.png" width="1568" height="363" alt="soriya."></h1></header>
+<main>
+<section class="band intro center"><div class="wrap">
+<h3>Small Steps. Big Futures.</h3>
+<p>Soriya is a student-led initiative dedicated to providing free, engaging academic support to elementary school students. We aim to make learning enjoyable, while helping young students develop confidence and reach their full potential.</p>
+</div></section>
+<section class="wrap why">
+<img src="images/why-soriya.jpg" alt="A student and a young child working together outdoors">
+<div><h2>Why Soriya?</h2>
+<p>Every student develops at their own pace. Soriya offers academic support that is tailored your child's strengths and needs. Whether they are catching up on tricky concepts or developing what they already know, our goal is to help them gain lasting confidence, enjoy learning, and hit key milestones along the way.</p></div>
+</section>
+<section class="band"><div class="wrap facts">
+<div><img src="images/cap.png" alt=""><strong>Grades:</strong><span>1-5</span></div>
+<div><img src="images/book.png" alt=""><strong>Subjects:</strong><span>Math and English</span></div>
+<div><img src="images/dollar.png" alt=""><strong>Cost:</strong><span>Completely Free</span></div>
+</div></section>
+<section>
+<div class="offer-title center"><h2>What We Offer</h2></div>
+<div class="offer"><div class="wrap">
+<div><img src="images/math.jpg" alt="A child holding up a drawing of letters and animals"><h3>Math &amp; Problem Solving</h3><p>We work on counting, sorting, and simple problem solving personalized to the student to make numbers feel more natural.</p></div>
+<div><img src="images/hands-on.jpg" alt="A child playing with modeling clay"><h3>Hands on Learning</h3><p>Encourages students to ask questions, try new things, and feel proud of what they accomplish over time.</p></div>
+<div><img src="images/reading.jpg" alt="A child holding up a colored-in worksheet"><h3>Reading &amp; Literacy</h3><p class="center">Helps practice long-term focus, follow multi-step directions, and work towards reading books fluently.</p></div>
+</div></div>
+</section>
+<section class="wrap partner">
+<h3>Partner With Us:</h3>
+<p>Soriya is looking to collaborate with local elementary schools, after-school programs and community organizations in the bay area, to make free academic support more accessible to young learners. We would love to work together to create meaningful learning opportunities within our community.</p>
+<p>If you would like to communicate with us, send us a message at learnwithsoriya@gmail.com</p>
+<a class="mail" href="mailto:learnwithsoriya@gmail.com" aria-label="Email Soriya"><svg width="16" height="13" viewBox="0 0 16 13" fill="none" stroke="#fff" stroke-width="1.5"><rect x="1" y="1" width="14" height="11" rx="1"/><path d="m1 2 7 5 7-5"/></svg></a>
+</section>
+<section class="band"><div class="wrap buttons"><a class="btn" href="our-team.html">Meet Our Tutors</a><a class="btn" href="registrations.html">Register Now!</a></div></section>
+</main>
+<footer>Contact us: <a href="mailto:learnwithsoriya@gmail.com">learnwithsoriya@gmail.com</a></footer>
+<script>
+const nav=document.getElementById("nav");
+const update=()=>nav.classList.toggle("scrolled",scrollY>10);
+addEventListener("scroll",update,{passive:true});update();
+</script>
+</body>
+</html>
